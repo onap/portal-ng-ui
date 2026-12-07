@@ -1,0 +1,7 @@
+distribution_type: container
+container_release_tag: 0.2.1
+project: portal-ng/ui
+ref: c3e290569823b8ac8234c2cb11084bc575f088db
+containers:
+    - name: portal-ng/ui
+      version: 0.2.1-20261204T2222
